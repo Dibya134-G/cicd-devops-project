@@ -34,6 +34,12 @@ pipeline {
             }
         }
 
+        stage('Security Scan') {
+            steps {
+                bat 'npm audit --audit-level=high'
+            }
+        }
+
         stage('Docker Build') {
             steps {
                 bat 'docker build -t cicd-app:%BUILD_NUMBER% .'
@@ -135,3 +141,4 @@ pipeline {
         }
     }
 }
+
