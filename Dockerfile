@@ -12,5 +12,4 @@ USER node
 
 EXPOSE 3000
 
-CMD ["node", "missing-file.js"]
-
+CMD ["npm", "start"]
