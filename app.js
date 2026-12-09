@@ -5,7 +5,7 @@ app.get("/", (req, res) => {
     res.send(`
         <h1>DevOps CI/CD Project</h1>
         <h2>Dibya Lochan Pradhan</h2>
-        <h3>Application Running Successfully</h3>
+        <h3>Automatic CI/CD Deployment Successful - Version 2</h3>
         <p>GitHub | Jenkins | Docker | Node.js</p>
     `);
 });
@@ -21,3 +21,4 @@ if (require.main === module) {
 }
 
 module.exports = app;
+
